@@ -1,7 +1,8 @@
 # Intrinsic excitability and motor skill learning in human motor cortex: cTMS and behavioural data with analysis code
 
 Analysis code for *Behavioural learning engages intrinsic plasticity in the human motor
-cortex* (Clennell et al.; see [Associated publication](#associated-publication)).
+cortex* (Clennell et al.). Preprint:
+[doi:10.64898/2026.11.19.767269](https://doi.org/10.64898/2026.11.19.767269).
 
 > This repository mirrors the code item of the archived deposit
 > ([doi:10.18742/34922793](https://doi.org/10.18742/34922793)). The data are archived
@@ -204,8 +205,7 @@ without MATLAB.
 These data and code accompany the article *Behavioural learning engages intrinsic
 plasticity in the human motor cortex* (B. Clennell, B. Luo, K. T. Lam, Y. Hu,
 A. V. Peterchev, R. Hannah). Figure, table and section numbers in this README refer to
-that article. The article is linked from the collection's page:
-<https://doi.org/10.18742/c.8820267>.
+that article. Preprint: <https://doi.org/10.64898/2026.11.19.767269>.
 
 ## Licence
 
