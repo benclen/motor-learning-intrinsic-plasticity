@@ -1,0 +1,22 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "axon-sdtc"
+version = "0.1.0"
+description = "Axon model (PENA fibre, PyFibers + NEURON) for the strength-duration results of the motor-learning paper"
+requires-python = ">=3.12"
+# The exact versions used for the paper are in requirements.txt. NEURON 9.0.1 has no
+# Windows wheel on PyPI: on Windows it comes from the official installer, and the other
+# packages are installed with --no-deps (see README.md).
+dependencies = [
+    "neuron==9.0.1",
+    "pyfibers==0.8.5",
+    "numpy",
+    "scipy",
+    "matplotlib",
+]
+
+[tool.setuptools.packages.find]
+where = ["src"]

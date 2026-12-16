@@ -1,0 +1,74 @@
+Third-party code in this repository
+===================================
+
+Two parts of code/ were written by others and are distributed under their own MIT
+licences, reproduced below. Everything else is covered by LICENSE.
+
+1. code/helpers/+utils/estTimeConstant.m
+-----------------------------------------
+Strength-duration time constant and rheobase estimation (method of Peterchev et al.
+2013), by Aman Aberra and Angel Peterchev. Published at
+https://github.com/apeterchev/TMS-strength-duration-time-constant-and-rheobase-estimation---Individual
+The copy here is an earlier version of that file: its default fit bounds differ (this
+project passes all of them from code/config.m) and its header is shorter.
+
+References:
+  Peterchev AV, Goetz SM, Westin GG, Luber B, Lisanby SH. Pulse width dependence of
+  motor threshold and input-output curve characterized with controllable pulse
+  parameter transcranial magnetic stimulation. Clin Neurophysiol 2013;124(7):1364-72.
+  https://doi.org/10.1016/j.clinph.2013.01.011
+  Menon P, Pavey N, Aberra AS, van den Bos MAJ, Wang R, Kiernan MC, Peterchev AV,
+  Vucic S. Dependence of cortical neuronal strength-duration properties on TMS pulse
+  shape. Clin Neurophysiol 2023;150:106-118.
+  https://doi.org/10.1016/j.clinph.2023.03.012
+
+MIT License
+
+Copyright (c) 2024 Angel V. Peterchev
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+2. code/helpers/external/+sl (sl.in.NULL, processVarargin, propValuePairsToStruct)
+-----------------------------------------------------------------------------------
+Input-parsing helpers used by estTimeConstant.m. The files are identical to those
+bundled in the repository above (same MIT licence, Copyright (c) 2024 Angel V.
+Peterchev). They originate from James Hokanson's matlab_standard_library
+(https://github.com/JimHokanson/matlab_standard_library), whose licence follows.
+
+The MIT License (MIT)
+
+Copyright (c) 2013, James Hokanson
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in
+all copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN
+THE SOFTWARE.

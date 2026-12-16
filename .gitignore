@@ -1,0 +1,17 @@
+# Data and results come from the archived data item (doi:10.18742/34807857)
+data/
+results/
+
+# MATLAB
+*.asv
+*.m~
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+*.egg-info/
+
+# OS
+Thumbs.db
+.DS_Store
